@@ -16,6 +16,8 @@ or run to Create a new personal access client
 
 php artisan passport:client --personal
 
+to migrate the database  run
+php artisan migarte
 
 run test create task api
 php artisan test --filter=TaskTest
