@@ -1,0 +1,171 @@
+{
+	"info": {
+		"_postman_id": "201ddd76-1d73-4dcf-8367-978f01af9d37",
+		"name": "Afrifounder",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "15598930",
+		"_collection_link": "https://planetary-escape-925734.postman.co/workspace/My-Workspace~d481843f-d20d-4f34-80cc-2f69e5718694/collection/15598930-201ddd76-1d73-4dcf-8367-978f01af9d37?action=share&source=collection_link&creator=15598930"
+	},
+	"item": [
+		{
+			"name": "register",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"John Doe\",\r\n    \"email\":\"stephenjason41@gmail.com\",\r\n    \"password\":\"Jason007@\",\r\n    \"password_confirmation\":\"Jason007@\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://127.0.0.1:8000/api/register"
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n   \r\n    \"email\":\"stephenjason41@gmail.com\",\r\n    \"password\":\"Jason007@\"\r\n  \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://127.0.0.1:8000/api/login"
+			},
+			"response": []
+		},
+		{
+			"name": "fetchuserdata",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "createtask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIwMTlhNjMyNi01NzZhLTcxOTktOGFiZC02NTEwNTc5MWU5NjYiLCJqdGkiOiJlMzA2YzRmODc3MjdmZTIyYzA4OTQ1YmFjZGUzMDEwOTFjMTQxMjYzM2ZkNGVlNWY5MDA2MzQ2ZGI2ZTY2OWUyOTVmYzE3YmFkNzhiMDYyZCIsImlhdCI6MTc2MjYwMDE0Mi4xNjExNDksIm5iZiI6MTc2MjYwMDE0Mi4xNjExNTMsImV4cCI6MTc5NDEzNjE0MS4zMTQ5MjYsInN1YiI6IjEiLCJzY29wZXMiOltdfQ.YfFQWGHjc7O7mY4JlShgw5N0IjBrYy8wO24H8kdeyPBB4rg0HDqOSAdgTPw-tYMuoqhXh8zmim00rKhWcLLXP4mtu6uMWUjOQ7h6GGGLTU1bOkPxFnTe0f-RA-DYU9kcGVL1bS9TdofwSD_gWBMTzoh_t1dMG0Znz_CfVT1BgqTHvPEK3LOw2WJmJzdxnbMzZlJ6BLw1YwD1iVVxgxFWjPbV24jYa6NXQATIz_JbZ7G_hbobT6OR_YX9LY00UEIcDyfmkBPithRikaGcf30fhjSP1IL4NltPTjrRqy4P6tWugwRz0cKuAts07MhVmY05kaqTtdnlMSGDnXuuhzh0BIvNhHbBoUINtmrhdTu7O2a4CVWsc5gQEhWqQasZQsdJm2YauZ2zP8ww1oPxN4p3iTdvaey1i-OZHn1p9aROBVEGLZkZxdr_6vzpVqHiWhqutS_f-f1CBASSy6Ql7KYc7J9fKbM3ZmmAbEj-IVWBUbcEiz9eqYNg_yNjlsz_fSD2ydVr9A7DkwmyLUrZi5hH6BzF1v_0393aY8MFHUEvZ17EFo9Gou_-dwHLV2b3WjhMTPqlwVXDlRA6Ky3nZAnCLUFJNpsgbV0z4E93JJ5fhxS8HMwJFakCScDm4OJo9M8QZdvTKHnytW2vxsCR9hihkBPhKGIvzytuyfN121ixC80"
+					}
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"title\":\"djhjhgjhhdhj jhr3gjhrgjh\",\r\n    \"description\":\"jhvjhrgjhgerjhge jhr3hgrgjhr\",\r\n    \"status\":\"pending\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://127.0.0.1:8000/api/createtask"
+			},
+			"response": []
+		},
+		{
+			"name": "fetchalltask",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "fetchtask",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "edittask",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIwMTlhNjMyNi01NzZhLTcxOTktOGFiZC02NTEwNTc5MWU5NjYiLCJqdGkiOiJlMzA2YzRmODc3MjdmZTIyYzA4OTQ1YmFjZGUzMDEwOTFjMTQxMjYzM2ZkNGVlNWY5MDA2MzQ2ZGI2ZTY2OWUyOTVmYzE3YmFkNzhiMDYyZCIsImlhdCI6MTc2MjYwMDE0Mi4xNjExNDksIm5iZiI6MTc2MjYwMDE0Mi4xNjExNTMsImV4cCI6MTc5NDEzNjE0MS4zMTQ5MjYsInN1YiI6IjEiLCJzY29wZXMiOltdfQ.YfFQWGHjc7O7mY4JlShgw5N0IjBrYy8wO24H8kdeyPBB4rg0HDqOSAdgTPw-tYMuoqhXh8zmim00rKhWcLLXP4mtu6uMWUjOQ7h6GGGLTU1bOkPxFnTe0f-RA-DYU9kcGVL1bS9TdofwSD_gWBMTzoh_t1dMG0Znz_CfVT1BgqTHvPEK3LOw2WJmJzdxnbMzZlJ6BLw1YwD1iVVxgxFWjPbV24jYa6NXQATIz_JbZ7G_hbobT6OR_YX9LY00UEIcDyfmkBPithRikaGcf30fhjSP1IL4NltPTjrRqy4P6tWugwRz0cKuAts07MhVmY05kaqTtdnlMSGDnXuuhzh0BIvNhHbBoUINtmrhdTu7O2a4CVWsc5gQEhWqQasZQsdJm2YauZ2zP8ww1oPxN4p3iTdvaey1i-OZHn1p9aROBVEGLZkZxdr_6vzpVqHiWhqutS_f-f1CBASSy6Ql7KYc7J9fKbM3ZmmAbEj-IVWBUbcEiz9eqYNg_yNjlsz_fSD2ydVr9A7DkwmyLUrZi5hH6BzF1v_0393aY8MFHUEvZ17EFo9Gou_-dwHLV2b3WjhMTPqlwVXDlRA6Ky3nZAnCLUFJNpsgbV0z4E93JJ5fhxS8HMwJFakCScDm4OJo9M8QZdvTKHnytW2vxsCR9hihkBPhKGIvzytuyfN121ixC80"
+					}
+				},
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"reference\":\"ea02de48-7a28-4130-898f-383419b486d3\",\r\n    \"status\":\"completed\"\r\n   \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://127.0.0.1:8000/api/edittask"
+			},
+			"response": []
+		},
+		{
+			"name": "deletetask",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
